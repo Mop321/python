@@ -1,31 +1,23 @@
-What the script does
+# LinkedIn Auto-Connector (Python + Selenium)
 
-This is a Python automation script that:
+This script automates sending **LinkedIn connection requests** for a chosen keyword.
 
-Opens LinkedIn in a browser.
+⚠️ **Use responsibly!** LinkedIn may restrict your account if you send too many requests.
 
-Asks the user to enter their LinkedIn email, password, and search keyword (for example "HR").
+---
 
-Logs in with those details.
+## Features
+- Asks for **email, password, and search keyword** at runtime.
+- Logs into LinkedIn automatically.
+- Searches profiles by your keyword (e.g., `"HR"`).
+- Clicks **Connect** on every profile and confirms sending.
+- Keeps scrolling until no more connect buttons are found.
 
-Searches LinkedIn for the keyword.
+---
 
-Automatically scrolls through results, finds all “Connect” buttons, and clicks them.
-
-Confirms the connection request (clicks “Send” / “Send without a note”) if a popup appears.
-
-Repeats until there are no more connect buttons.
-
-Why it’s useful
-
-Anyone with basic Python knowledge can run it.
-
-No need to edit the code – the script asks for inputs when it starts.
-
-Saves time compared to manually clicking “Connect” hundreds of times.
-
-⚠️ Important Warnings
-
-Automating LinkedIn actions can get your account restricted if you overuse it.
-
-Don’t hardcode your password in the script – the input() method is safer because the script only asks for it at runtime.
+## Requirements
+- Python 3.x
+- Google Chrome installed
+- Packages:
+  ```bash
+  pip install selenium webdriver-manager
